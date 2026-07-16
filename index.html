@@ -1,0 +1,169 @@
+```html
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClockHub</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="ri-time-fill"></i>
+            <h2>ClockHub</h2>
+        </div>
+
+        <button class="menu active" data-page="clock">
+            <i class="ri-time-line"></i>
+            <span>Soat</span>
+        </button>
+
+        <button class="menu" data-page="alarm">
+            <i class="ri-alarm-warning-line"></i>
+            <span>Budilnik</span>
+        </button>
+
+        <button class="menu" data-page="stopwatch">
+            <i class="ri-timer-line"></i>
+            <span>Sekundomer</span>
+        </button>
+
+        <button class="menu" data-page="timer">
+            <i class="ri-hourglass-line"></i>
+            <span>Taymer</span>
+        </button>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="content">
+
+        <header>
+
+            <h1>ClockHub</h1>
+
+            <p>Professional Time Manager</p>
+
+        </header>
+
+        <!-- Digital Clock -->
+
+        <section id="clock" class="page active">
+
+            <div class="clock-card">
+
+                <h2>Joriy vaqt</h2>
+
+                <div id="time">00:00:00</div>
+
+                <div id="date">
+                    1 Yanvar 2026
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Alarm -->
+
+        <section id="alarm" class="page">
+
+            <div class="card">
+
+                <h2>Budilnik</h2>
+
+                <input type="time" id="alarmTime">
+
+                <button id="setAlarm">
+                    Budilnikni o'rnatish
+                </button>
+
+                <div id="alarmList"></div>
+
+            </div>
+
+        </section>
+
+        <!-- Stopwatch -->
+
+        <section id="stopwatch" class="page">
+
+            <div class="card">
+
+                <h2>Sekundomer</h2>
+
+                <div id="stopwatchDisplay">
+                    00:00:00.00
+                </div>
+
+                <div class="buttons">
+
+                    <button id="startStopwatch">
+                        Boshlash
+                    </button>
+
+                    <button id="pauseStopwatch">
+                        Pauza
+                    </button>
+
+                    <button id="resetStopwatch">
+                        Tiklash
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Timer -->
+
+        <section id="timer" class="page">
+
+            <div class="card">
+
+                <h2>Taymer</h2>
+
+                <input
+                    type="number"
+                    id="minutes"
+                    placeholder="Daqiqa">
+
+                <button id="startTimer">
+                    Taymerni boshlash
+                </button>
+
+                <div id="timerDisplay">
+                    00:00
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```
